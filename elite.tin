@@ -1,0 +1,27 @@
+#nop #read worlds.tin
+#read mapwin.tin
+#read killcount.tin
+#alias {elite} {#session elite eliteusa.ddns.net 4000;#log append elite.log}
+
+#split
+
+#nop #draw White box 1 1 6 81 {Chat/Tell Box}
+#nop #draw White box 7 1 31 81 {Main Buffer Box}
+#nop #draw White box 1 82 6 136 {Condition Box}
+#nop #draw White box 7 82 31 136 {Map Box hopefully with tabbed aliases and triggers}
+
+    #split 6 1 0 -80
+#nop    #action {There is no exit in that direction.} {#map undo}
+    #action {^You are thirsty.} {stand;drin cant}
+    #action {^You are hungry.} {stand;get bread bag;eat bread}
+    #action {Your light begins to flicker and fade.} {remove pou;get lamp pou; hold lamp; sac lamp;wear pou}
+    #alias {heal} {get heal bag;quaff heal}
+    #alias {recall} {get recall bag;recite recall}
+    #alias {c-lb} {get silv bag: hold silv; use silv %1: hold four; put silv bag}
+    #alias {id} {get ident bag; recite ident %1}
+    #alias {bag} {look in bag}
+    #alias {pou} {look in pouch}
+
+
+    #action {By what name do you wish to be known?} {#send Jefren\n}
+    #action {Password:} {#send iamvstalker\n;#send\n;#send 1\n}
