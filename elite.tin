@@ -21,7 +21,3 @@
     #alias {id} {get ident bag; recite ident %1}
     #alias {bag} {look in bag}
     #alias {pou} {look in pouch}
-
-
-    #action {By what name do you wish to be known?} {#send Jefren\n}
-    #action {Password:} {#send iamvstalker\n;#send\n;#send 1\n}
