@@ -1,7 +1,7 @@
 import weechat
 
-#                channel      nick        command to run
-JOIN_ACTIONS = {"#rpg-idle": ["Jefren", "/msg rpgidle login Shinjo foxykat1"],}
+#              {"channel": ["nick to watch for",  "command to run"]}
+JOIN_ACTIONS = {"#weechat": ["Jefren", "/msg Hello Everyone!"],}
 
 def join_cb(data, signal, signal_data):
     server = signal.split(",")[0]
